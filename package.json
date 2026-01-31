@@ -1,0 +1,26 @@
+{
+  "name": "singlish-sinhala-test-automation",
+  "version": "1.0.0",
+  "description": "Automated testing for Singlish to Sinhala converter - IT3040 Assignment 1",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:positive": "npx playwright test tests/positive-tests.spec.js",
+    "test:negative": "npx playwright test tests/negative-tests.spec.js",
+    "test:ui": "npx playwright test tests/ui-tests.spec.js",
+    "test:all": "npx playwright test --reporter=html",
+    "report": "npx playwright show-report test-results/html-report"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "automation",
+    "singlish",
+    "sinhala"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
